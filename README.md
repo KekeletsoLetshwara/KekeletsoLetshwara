@@ -1,5 +1,5 @@
 <div align="center">
-## Hi there 👋
+  Hi there 👋
 
 I'm Kekeletso Letshwara, an ICT student at Sol Plaatje University building full-stack applications and exploring cloud infrastructure.
 
